@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 00</title>
+</head>
+<body>
+    <script>
+        class Car{
+            #model;
+            #year;
+            constructor (model, year){
+                this.#model = model;
+                this.#year = year;
+            }
+            Print(){
+                console.log("Model: " + this.#model);
+                console.log("Year: "+ this.#year);
+            }
+
+            get Model(){
+                return this.#model;
+            }
+            get Year(){
+                return this.#year;
+            }
+            set Model(value){
+                this.#model = value;
+            }
+            set Year(value){
+                this.#year = value;
+            }
+        }
+
+        let obj1 = new Car("Audi A5", 2023);
+        obj1.Print();
+        obj1.Year = 2021;
+        obj1.Print();
+    </script>
+</body>
+</html>
